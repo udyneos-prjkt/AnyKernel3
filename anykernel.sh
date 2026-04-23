@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # begin properties
 properties() { '
-kernel.string=Skywalker Kernel By @mnrdnn
+kernel.string=GreenforceKernel By @mnrdnn Based On ShockwaveKernel
 do.devicecheck=0
 do.modules=0
 do.systemless=1
@@ -37,5 +37,4 @@ patch_vbmeta_flag=auto;
 dump_boot; # use split_boot to skip ramdisk unpack, e.g. for devices with init_boot ramdisk
 
 write_boot; # use flash_boot to skip ramdisk repack, e.g. for devices with init_boot ramdisk
-## end boot 
-install
+## end boot install
